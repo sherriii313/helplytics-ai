@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en" class="bg-[#0B0F19]">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Specification Analysis Vector — Helplytics AI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="text-gray-300 antialiased min-h-screen pt-24 pb-12">
+    <nav id="global-nav" class="glass-nav fixed top-0 left-0 w-full z-50"></nav>
+
+    <main id="detail-workspace" class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 mt-8">
+        <div class="mb-6 flex items-center space-x-2">
+            <a href="feed.html" class="text-xs text-indigo-400 hover:text-indigo-300 transition font-medium">← Back to Request Stream Grid</a>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            <div class="lg:col-span-2 space-y-6">
+                <div class="glass-card rounded-2xl p-8 border border-gray-800 relative space-y-6">
+                    <div class="flex items-center justify-between pb-4 border-b border-gray-800/60">
+                        <span id="det-category" class="text-xs font-bold tracking-wider text-indigo-400 bg-indigo-500/10 px-3 py-1 rounded-md border border-indigo-500/20 uppercase">Category</span>
+                        <div class="flex items-center space-x-2">
+                            <span id="det-status-dot"></span>
+                            <span id="det-status-text" class="text-xs font-bold text-gray-400">STATUS</span>
+                        </div>
+                    </div>
+
+                    <h1 id="det-title" class="text-2xl md:text-3xl font-extrabold text-white tracking-tight leading-tight">Ticket Heading Asset Title</h1>
+                    
+                    <div>
+                        <h4 class="text-xs font-bold uppercase tracking-wider text-gray-500 mb-2">Technical Description Payload</h4>
+                        <p id="det-desc" class="text-sm text-gray-300 leading-relaxed bg-gray-900/30 p-4 rounded-xl border border-gray-800/80 whitespace-pre-wrap">Content specifications copy dynamic loading process...</p>
+                    </div>
+
+                    <div>
+                        <h4 class="text-xs font-bold uppercase tracking-wider text-gray-500 mb-2">Assigned Metadata Indicators</h4>
+                        <div id="det-tags" class="flex flex-wrap gap-2"></div>
+                    </div>
+                </div>
+
+                <div class="glass-card rounded-2xl p-6 border border-emerald-500/10 bg-emerald-950/5 relative overflow-hidden">
+                    <div class="flex items-center space-x-2 mb-2">
+                        <span class="text-xs bg-emerald-500/10 text-emerald-400 font-bold px-2 py-0.5 rounded border border-emerald-500/20">AI Summary Block</span>
+                    </div>
+                    <p id="det-ai-summary" class="text-sm font-medium italic text-gray-300 tracking-wide">"Analyzing description metrics..."</p>
+                </div>
+            </div>
+
+            <div class="lg:col-span-1">
+                <div class="glass-card rounded-2xl p-6 border border-gray-800 sticky top-24 space-y-5">
+                    <div>
+                        <h4 class="text-xs font-bold uppercase tracking-wider text-gray-400 mb-1">Operational Protocol Execution</h4>
+                        <p class="text-[11px] text-gray-500">Ticket Stream interaction operations matrix</p>
+                    </div>
+
+                    <div class="pt-4 border-t border-gray-800 space-y-3">
+                        <button id="btn-action-primary" class="w-full bg-indigo-600 hover:bg-indigo-500 text-white text-sm font-semibold py-3 rounded-xl transition shadow-lg shadow-indigo-600/10">
+                            I Can Help
+                        </button>
+                        <button id="btn-action-resolve" class="w-full bg-gray-900 hover:bg-emerald-900/40 hover:text-emerald-400 text-gray-300 text-sm font-semibold py-3 rounded-xl border border-gray-800 hover:border-emerald-900/60 transition">
+                            Mark as Solved
+                        </button>
+                    </div>
+
+                    <div class="pt-4 border-t border-gray-800 text-[11px] text-gray-500 flex justify-between items-center">
+                        <span>Origin Entity Instance:</span>
+                        <span id="det-creator" class="font-semibold text-gray-300">User</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/storage.js"></script>
+    <script src="js/ai.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en" class="bg-[#0B0F19]">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Synthesize Ticket — Helplytics AI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="text-gray-300 antialiased min-h-screen pt-24 pb-12">
+    <nav id="global-nav" class="glass-nav fixed top-0 left-0 w-full z-50"></nav>
+
+    <main class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 mt-8">
+        <div class="mb-8">
+            <h1 class="text-3xl font-extrabold text-white tracking-tight">Synthesize Service Ticket</h1>
+            <p class="text-sm text-gray-400 mt-1">Real-time local logic layers process text input parameters instantly</p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            <div class="lg:col-span-2">
+                <form id="create-request-form" class="space-y-6">
+                    <div class="glass-card rounded-2xl p-6 border border-gray-800 space-y-6">
+                        <div>
+                            <label class="block text-xs font-bold uppercase tracking-wider text-gray-400 mb-2">Ticket Structural Heading</label>
+                            <input type="text" id="req-title" required autocomplete="off" placeholder="e.g. Global flexbox scaling collapse bug in modern DOM layout"
+                                class="w-full bg-gray-900/60 border border-gray-800 focus:border-indigo-500 rounded-xl px-4 py-3 text-sm text-white placeholder-gray-600 outline-none transition">
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-bold uppercase tracking-wider text-gray-400 mb-2">Contextual Description Specs</label>
+                            <textarea id="req-desc" rows="5" required placeholder="Describe your parameters, framework errors, or syntax issues explicitly here..."
+                                class="w-full bg-gray-900/60 border border-gray-800 focus:border-indigo-500 rounded-xl px-4 py-3 text-sm text-white placeholder-gray-600 outline-none transition resize-none"></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-500 hover:to-purple-500 text-white font-semibold py-3.5 rounded-xl transition shadow-xl shadow-indigo-600/10">
+                            Commit Request Stream
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+            <div class="lg:col-span-1 space-y-4">
+                <div class="glass-card rounded-2xl p-5 border border-gray-800/80 sticky top-24 space-y-5">
+                    <div>
+                        <h4 class="text-xs font-bold uppercase tracking-wider text-indigo-400 mb-1">AI Analytical Engine</h4>
+                        <p class="text-[11px] text-gray-500 leading-tight">Dynamic processing heuristic monitor output</p>
+                    </div>
+                    
+                    <div class="pt-4 border-t border-gray-800">
+                        <label class="block text-[10px] font-bold uppercase text-gray-400 tracking-wider mb-2">Suggested Index Tags</label>
+                        <div id="ai-tags-preview" class="flex flex-wrap gap-1.5">
+                            <span class="text-xs text-gray-500 italic">Awaiting text entry...</span>
+                        </div>
+                    </div>
+
+                    <div class="pt-4 border-t border-gray-800 hidden">
+                        <label class="block text-[10px] font-bold uppercase text-gray-400 tracking-wider mb-1.5">Predicted Category Vector</label>
+                        <span id="ai-category-badge" class="inline-block bg-purple-500/10 text-purple-300 text-xs font-semibold px-2.5 py-1 rounded-lg border border-purple-500/20"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/storage.js"></script>
+    <script src="js/ai.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

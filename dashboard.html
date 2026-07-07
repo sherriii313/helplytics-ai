@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en" class="bg-[#0B0F19]">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workspace — Helplytics AI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="text-gray-300 antialiased min-h-screen pt-24 pb-12">
+    <nav id="global-nav" class="glass-nav fixed top-0 left-0 w-full z-50"></nav>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-6">
+        <div class="flex flex-col md:flex-row items-start md:items-center justify-between mb-10 pb-6 border-b border-gray-800/80">
+            <div>
+                <h1 id="user-welcome" class="text-3xl font-extrabold text-white tracking-tight">Welcome, Operator</h1>
+                <p class="text-sm text-gray-400 mt-1">Community assistance optimization dashboard engine metrics</p>
+            </div>
+            <div class="mt-4 md:mt-0 flex items-center space-x-3">
+                <a href="create.html" class="bg-indigo-600 hover:bg-indigo-500 text-white text-sm font-semibold px-5 py-2.5 rounded-xl transition shadow-lg shadow-indigo-600/10">Synthesize Request</a>
+                <a href="feed.html" class="bg-gray-900 hover:bg-gray-800 text-gray-200 text-sm font-semibold px-5 py-2.5 rounded-xl border border-gray-800 transition">View Matrix Feed</a>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            <div class="lg:col-span-2 space-y-8">
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                    <div class="glass-card rounded-2xl p-6 border border-gray-800">
+                        <p class="text-xs uppercase text-gray-500 font-bold tracking-wider mb-2">Cluster Requests</p>
+                        <p id="stat-total-req" class="text-4xl font-extrabold text-white">0</p>
+                    </div>
+                    <div class="glass-card rounded-2xl p-6 border border-gray-800">
+                        <p class="text-xs uppercase text-gray-500 font-bold tracking-wider mb-2">Resolved States</p>
+                        <p id="stat-solved-req" class="text-4xl font-extrabold text-emerald-400">0</p>
+                    </div>
+                    <div class="glass-card rounded-2xl p-6 border border-gray-800">
+                        <p class="text-xs uppercase text-gray-500 font-bold tracking-wider mb-2">Personal Score</p>
+                        <p id="user-trust-score" class="text-4xl font-extrabold text-purple-400">💎 100</p>
+                    </div>
+                </div>
+
+                <div class="glass-card rounded-2xl p-6 border border-gray-800">
+                    <h3 class="text-base font-bold text-white mb-2">Operational Analytics Status</h3>
+                    <p class="text-sm text-gray-400 leading-relaxed mb-4">All heuristic evaluation channels running at peak capabilities. Ensure when providing technical mitigation to complete the resolution protocols loop inside details views to acquire validation credentials score values.</p>
+                    <div class="h-1.5 w-full bg-gray-800 rounded-full overflow-hidden">
+                        <div class="h-full bg-gradient-to-r from-indigo-500 to-purple-600 rounded-full w-4/5"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="lg:col-span-1">
+                <div class="glass-card rounded-2xl p-6 border border-gray-800">
+                    <h3 class="text-base font-bold text-white mb-1">Network Trust Leaderboard</h3>
+                    <p class="text-xs text-gray-400 mb-6">Top validating engineering peer entities</p>
+                    <div id="leaderboard-list" class="space-y-3">
+                        </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/storage.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
